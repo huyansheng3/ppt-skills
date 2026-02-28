@@ -263,9 +263,9 @@ def create_profile_page(c):
     y_start = SLIDE_HEIGHT - 1.5 * inch
     
     events = [
-        ("2020.3", "快手", "前端专家"),
-        ("2015-2020", "纷享销客", "前端团队负责人"),
-        ("2013-2015", "易传单", "合伙人 | CTO"),
+        ("2020.3", "某互联网公司", "前端专家"),
+        ("2015-2020", "某SaaS公司", "前端团队负责人"),
+        ("2013-2015", "某创业公司", "合伙人 | CTO"),
     ]
     
     for i, (time, company, role) in enumerate(events):

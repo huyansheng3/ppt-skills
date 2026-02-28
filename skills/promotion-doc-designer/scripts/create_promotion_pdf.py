@@ -313,11 +313,11 @@ def main():
             {"type": "bullet", "content": "研发效率低 - 技术栈复杂，学习路线曲折"},
             {"type": "bullet", "content": "技术基建缺失 - 缺乏监控、测试、CI/CD"},
             {"type": "heading", "content": "目标"},
-            {"type": "text", "content": "将一起写文档转自研，融合快手基础研发体系"},
+            {"type": "text", "content": "将文档系统转自研，融合公司基础研发体系"},
             {"type": "heading", "content": "行动"},
             {"type": "bullet", "content": "采用 Webpack + TypeScript + React 技术栈"},
             {"type": "bullet", "content": "使用 babel AST 自动化重构代码"},
-            {"type": "bullet", "content": "融合快手基础设施（CI/CD, radar, yoda）"}
+            {"type": "bullet", "content": "融合公司基础设施（CI/CD, 监控, 部署平台）"}
         ]
     )
     

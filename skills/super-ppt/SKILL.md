@@ -83,7 +83,7 @@ editor.add_card(1, ...)       # 使用提取的卡片背景色
 ~/.ppt-styles/
 ├── my-company.json      # 从 PPT 提取的样式
 ├── promotion-v2.json    # 从 PDF 提取的样式
-└── kuaishou.json        # 自定义企业样式
+└── my-corp.json         # 自定义企业样式
 ```
 
 ### 样式配置格式
@@ -226,7 +226,7 @@ engine.add_slide_transition(1, "push")
 
 ```python
 # 使用用户主题
-editor = open_ppt("my.pptx", theme="kuaishou")  # 从 ~/.ppt-styles/kuaishou.json 加载
+editor = open_ppt("my.pptx", theme="my-corp")  # 从 ~/.ppt-styles/my-corp.json 加载
 ```
 
 ## 核心 API
